@@ -1,0 +1,8 @@
+{
+  "name": "Logiqo by Odank",
+  "description": "A high-performance AI assistant platform featuring advanced text generation, image-to-text, text-to-image, and text/image-to-video generation, built with a familiar and intuitive interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
